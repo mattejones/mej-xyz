@@ -11,5 +11,9 @@ export default defineConfig({
   markdown: {
     remarkPlugins: [remarkMath],
     rehypePlugins: [[rehypeKatex, { strict: false, throwOnError: false }]],
+    remarkRehype: {
+      footnoteLabel: "References",
+      footnoteLabelProperties: {},
+    },
   },
 });

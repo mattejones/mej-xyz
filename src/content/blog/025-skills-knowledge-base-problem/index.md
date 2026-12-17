@@ -26,8 +26,6 @@ Have someone decide when things disagree, overlap or are wrong. A named owner or
 
 What I'm sharing isn't new. Knowledge management spent decades learning these lessons, and we shouldn't leave them behind as AI brings the old problems back.
 
-## References
-
 [^1]: Microsoft and LinkedIn (2024). AI at Work Is Here. Now Comes the Hard Part. 2024 Work Trend Index Annual Report, 8 May 2024. <https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part>
 
 [^2]: Salesforce (2026). New Research: Work Gets Trapped in Single-Player AI. Executives Are Ready for Multiplayer. Salesforce News, 27 October 2026. <https://www.salesforce.com/news/stories/work-stalls-isolated-ai-tools>
